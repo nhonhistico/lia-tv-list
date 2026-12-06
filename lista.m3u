@@ -832,7 +832,7 @@
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-2-us.png",
     "urls": [
       "http://200.48.65.77:8000/play/a012",
-      "http://186.148.196.100:8000/play/a01i"
+      "http://186.148.196.100:8000/play/a01i",
       "http://181.78.8.199:8000/play/a08z/index.m3u8",
       "http://181.78.8.199:8000/play/a0ka/index.m3u8",
       "http://190.61.47.54:8000/play/a005/index.m3u8",
@@ -1190,7 +1190,7 @@
   {
     "name": "Natgeo",
     "group": "Documentales",
-    "logoUrl": " https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/national-geographic-pl.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/national-geographic-pl.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/NATGEO/default/index.m3u8",
       "http://200.48.65.77:8000/play/a02e",
@@ -1362,7 +1362,7 @@
   {
     "name": "HBO 2",
     "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-2-ar.png,
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-2-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/HBO2/default/index.m3u8",
       "http://181.78.88.113:9800/play/a0fk/index.m3u8",
@@ -1809,7 +1809,7 @@
   {
     "name": "Sony Movies",
     "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sony-movies-us.png,
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sony-movies-us.png",
     "urls": [
       "http://200.48.65.77:8000/play/a02q",
       "https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8"
@@ -1915,5 +1915,5 @@
     "urls": [
       "http://mundo2.pro/live/iker12/iker12/452451.ts"
     ]
-  },
+  }
 ]
