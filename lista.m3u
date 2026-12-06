@@ -1410,7 +1410,7 @@
   {
     "name": "HBO Extreme",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-xtreme-ar.png",
     "urls": [
       "http://38.56.98.110:8050/play/a031/index.m3u8",
       "http://45.188.229.33:8000/play/a13n/index.m3u8"
