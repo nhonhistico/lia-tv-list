@@ -14,8 +14,8 @@
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/disney-jr-ar.png",
     "urls": [
       "http://191.97.49.82:8001/play/a004/index.m3u8",
-      "http://200.48.65.77:8000/play/a00c",
-      "https://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISNEYJR/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISNEYJUNIOR_stream_ec&_cdn_session=4152470739&_cdn_token=f98c2424a5720e11c8caa053de727fbd4dc3b0f8"
+      "https://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISNEYJR/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISNEYJUNIOR_stream_ec&_cdn_session=4152470739&_cdn_token=f98c2424a5720e11c8caa053de727fbd4dc3b0f8",
+      "http://200.48.65.77:8000/play/a00c"
     ]
   },
   {
@@ -93,7 +93,8 @@
       "http://181.78.8.199:8000/play/a07l/index.m3u8",
       "http://190.108.83.69:8000/play/a03l",
       "http://38.210.3.64:8090/play/a0cx/index.m3u8?hls",
-      "http://38.56.98.110:8050/play/a03z/index.m3u8"
+      "http://38.56.98.110:8050/play/a03z/index.m3u8",
+      "http://186.148.196.100:8000/play/a020"
     ]
   },
   {
@@ -151,7 +152,8 @@
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/bitme-lam.png",
     "urls": [
       "http://200.48.65.77:8000/play/a020",
-      "http://181.78.8.199:8000/play/a0ga/index.m3u8"
+      "http://181.78.8.199:8000/play/a0ga/index.m3u8",
+      "http://186.148.196.100:8000/play/a00h"
     ]
   },
   {
@@ -240,7 +242,7 @@
   {
     "name": "TN",
     "group": "Argentina",
-    "logoUrl": "https://clarovideocdn9.clarovideo.net/PELICULAS/TN/EXPORTACION_WEB/SS/TN_t-290x163.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tn-todo-noticias-ar.png",
     "urls": [
       "http://45.188.229.33:8000/play/a1a3/index.m3u8?hls",
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/55.m3u8",
@@ -251,7 +253,7 @@
   {
     "name": "C5N",
     "group": "Argentina",
-    "logoUrl": "https://clarovideocdn9.clarovideo.net/PELICULAS/C5NHD/EXPORTACION_WEB/SS/C5NHD_t-290x163.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/c5n-ar.png",
     "urls": [
       "http://45.134.141.161:2200/ARG/C5N/index.m3u8"
     ]
@@ -259,7 +261,7 @@
   {
     "name": "A24",
     "group": "Argentina",
-    "logoUrl": "https://clarovideocdn9.clarovideo.net/PELICULAS/A24/EXPORTACION_WEB/SS/A24_t-290x163.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a24-ar.png",
     "urls": [
       "http://181.209.80.115:8000/play/a24",
       "http://45.134.141.161:2200/ARG/A24/index.m3u8"
@@ -280,6 +282,14 @@
     "logoUrl": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true",
     "urls": [
       "http://lotv.plus:80/play/tPApH_2y8rfTM5JTOBjBg2LpEa-1pXbJFz4yOFcEKOTvrVJC4lPN2kxcRbyA66hz/ts"
+    ]
+  },
+  {
+    "name": "TVR",
+    "group": "Musica",
+    "logoUrl": "https://media.cms-mspress.com/tenant/5f4534bd9d9a9e5e37ecdd8a/mediaLibrary/photo/0f104acc-6fb2-4629-b468-b5e8231ff2e3-extra-large-standard-q100.webp",
+    "urls": [
+      "http://181.78.88.113:9800/play/a0at/index.m3u8"
     ]
   },
   {
@@ -319,7 +329,8 @@
       "http://200.48.65.77:8000/play/a028",
       "http://190.108.83.69:8000/play/a03f",
       "http://38.56.98.110:8050/play/a03r/index.m3u8",
-      "http://45.188.229.33:8000/play/a134/index.m3u8"
+      "http://45.188.229.33:8000/play/a134/index.m3u8",
+      "http://186.148.196.100:8000/play/a02w"
     ]
   },
   {
@@ -386,7 +397,7 @@
   {
     "name": "VIA X",
     "group": "Chile",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://canalviax.com/wp-content/uploads/elementor/thumbs/01_VIAX-rmdutezq85p9mwoo412l5fq0qauhn8k4slypbyl0a4.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/VIAX/default/index.m3u8",
       "http://181.78.88.113:9800/play/a09l/index.m3u8"
@@ -406,7 +417,8 @@
     "group": "Chile",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/24-horas.png",
     "urls": [
-      "http://181.78.88.113:9800/play/a09o/index.m3u8"
+      "http://181.78.88.113:9800/play/a09o/index.m3u8",
+      "https://mdstrm.com/live-stream-playlist/57d1a22064f5d85712b20dab.m3u8"
     ]
   },
   {
@@ -421,36 +433,26 @@
   {
     "name": "CHV Noticias",
     "group": "Chile",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/CHV_Noticias_2018.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/PARAMOUNT/default/index.m3u8"
     ]
   },
-  {
-    "name": "Las Estrellas",
+    {
+    "name": "Azteca",
     "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://181.78.88.113:9800/play/a089/index.m3u8",
-      "http://200.48.65.77:8000/play/a01l",
-      "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
-      "http://38.210.3.64:8090/play/a0o6/index.m3u8?hls",
-      "http://45.188.229.33:8000/play/a1j3/index.m3u8"
-    ]
-  },
-  {
-    "name": "Azteca Internacional",
-    "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-mx.png",
     "urls": [
       "http://200.48.65.77:8000/play/a01r",
-      "http://191.97.49.82:8001/play/a019/index.m3u8"
+      "http://191.97.49.82:8001/play/a019/index.m3u8",
+      "http://186.148.196.100:8000/play/a02j",
+      "http://186.148.196.100:8000/play/a013"
     ]
   },
   {
     "name": "RCN Colombia",
     "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://www.asomedios.com/wp-content/uploads/2017/08/logo-rcn.png",
     "urls": [
       "http://181.78.8.199:8000/play/a09l/index.m3u8",
       "http://181.78.8.199:8000/play/a0jy/index.m3u8"
@@ -476,7 +478,7 @@
   {
     "name": "Antena 3 España",
     "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/antena-3-es.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/ANTENA3/default/index.m3u8"
     ]
@@ -484,11 +486,12 @@
   {
     "name": "Univisión",
     "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/univision-us.png",
     "urls": [
       "http://181.78.8.199:8000/play/a0at/index.m3u8",
       "http://181.78.8.199:8000/play/a0kn/index.m3u8",
-      "http://200.48.65.77:8000/play/a00x"
+      "http://200.48.65.77:8000/play/a00x",
+      "http://186.148.196.100:8000/play/a01p"
     ]
   },
   {
@@ -506,14 +509,6 @@
     "logoUrl": "https://i.imgur.com/iiecqdd.png",
     "urls": [
       "https://video.udwn.net:19360/miturnotv/miturnotv.m3u8"
-    ]
-  },
-  {
-    "name": "MiTV",
-    "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://190.128.214.97:64333/play/a02w/index.m3u8"
     ]
   },
   {
@@ -587,19 +582,20 @@
     ]
   },
   {
+    "name": "Hispan TV",
+    "group": "Otros Países",
+    "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9eErCdWkrm520lBDCar-i24sQzfViaMKQamFhkTs_6qpOM28JnAD05gMN&s=10",
+    "urls": [
+      "https://lb-cdn.sepehrtv.ir/securelive3/hispansd/hispansd.m3u8"
+    ]
+  },
+  {
     "name": "TVE Internacional",
     "group": "Noticias",
     "logoUrl": "https://i.imgur.com/zgFOh52.png",
     "urls": [
-      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_dvr_1080.m3u8"
-    ]
-  },
-  {
-    "name": "Hispan TV",
-    "group": "Noticias",
-    "logoUrl": "https://cdn77.pressenza.com/wp-content/uploads/2016/01/HispanTV-300x128.jpg",
-    "urls": [
-      "http://167.249.23.102:8000/play/a0h0/index.m3u8"
+      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_dvr_1080.m3u8",
+      "http://186.148.196.100:8000/play/a010"
     ]
   },
   {
@@ -608,7 +604,8 @@
     "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/b/b1/Logo_de_telesur_2005-2011.png/revision/latest?cb=20210308032446&path-prefix=es",
     "urls": [
       "http://200.48.65.77:8000/play/a02b",
-      "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8"
+      "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
+      "http://186.148.196.100:8000/play/a01i"
     ]
   },
   {
@@ -617,7 +614,149 @@
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
     "urls": [
       "http://200.48.65.77:8000/play/a029",
-      "http://38.134.250.110:8000/play/a00n/index.m3u8"
+      "http://38.134.250.110:8000/play/a00n/index.m3u8",
+      "http://186.148.196.100:8000/play/a00f"
+    ]
+  },
+  {
+    "name": "MTV Flow Latino",
+    "group": "Musica",
+    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "urls": [
+      "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
+    ]
+  },
+  {
+    "name": "Telehit",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/telehit-mx.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a010",
+      "http://186.148.196.100:8000/play/a01r"
+    ]
+  },
+  {
+    "name": "Telehit Musica",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/telehit-musica-mx.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a018"
+    ]
+  },
+  {
+    "name": "HTV",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/htv-ar.png",
+    "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/HTV/default/index.m3u8"
+    ]
+  },
+  {
+    "name": "VClassicTV",
+    "group": "Musica",
+    "logoUrl": "https://vclassictv.cl/wp-content/uploads/2026/08/LogoVclassic2-scaled.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a01y",
+      "http://186.148.196.100:8000/play/a02z",
+      "http://38.210.3.64:8090/play/a0kd/index.m3u8?hls"
+    ]
+  },
+  {
+    "name": "RumbaTV",
+    "group": "Musica",
+    "logoUrl": "https://static.wixstatic.com/media/b09c68_7d211e97abd343beac977d3c87e08c15~mv2.png/v1/fill/w_300,h_124,al_c,q_85,enc_avif,quality_auto/b09c68_7d211e97abd343beac977d3c87e08c15~mv2.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a01z",
+      "http://186.148.196.100:8000/play/a02h"
+    ]
+  },
+  {
+    "name": "Portal Fox Mix",
+    "group": "Musica",
+    "logoUrl": "https://www.portalfoxmix.cl/radioenvivo/images/recta-pfm-tv.png",
+    "urls": [
+      "https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8"
+    ]
+  },
+  {
+    "name": "Vevo Latino",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/vevo-latino-vod.png",
+    "urls": [
+      "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "name": "Radio M2o",
+    "group": "Musica",
+    "logoUrl": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f12080cb1fe8a90df78e425df3f7a6d3.webp",
+    "urls": [
+      "https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u"
+    ]
+  },
+  {
+    "name": "Music Box Classic",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/music-box-classic-pl.png",
+    "urls": [
+      "http://88.212.15.50/live/mb_classic/index.m3u8"
+    ]
+  },
+  {
+    "name": "Music Box Dance",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/music-box-dance-pl.png",
+    "urls": [
+      "http://88.212.15.50/live/mb_dance/index.m3u8"
+    ]
+  },
+  {
+    "name": "Music Box Hits",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/music-box-hits-pl.png",
+    "urls": [
+      "http://88.212.15.50/live/mb_hits/index.m3u8"
+    ]
+  },
+  {
+    "name": "Music Box Sexy",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/music-box-sexy-pl.png",
+    "urls": [
+      "http://88.212.15.50/live/mb_sexy/index.m3u8"
+    ]
+  },
+  {
+    "name": "Mi Musica Hits",
+    "group": "Musica",
+    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "urls": [
+      "http://191.97.49.82:8001/play/a00x/index.m3u8"
+    ]
+  },
+  {
+    "name": "Mi Musica Reggaeton",
+    "group": "Musica",
+    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "urls": [
+      "http://181.78.12.119:16123/play/ch53/index.m3u8",
+      "http://191.97.49.82:8001/play/a00w/index.m3u8"
+    ]
+  },
+  {
+    "name": "Mi Musica Romantica",
+    "group": "Musica",
+    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "urls": [
+      "http://181.78.12.119:16123/play/ch54/index.m3u8"
+    ]
+  },
+  {
+    "name": "Mi Musica Salsa",
+    "group": "Musica",
+    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "urls": [
+      "http://181.78.12.119:16123/play/ch55/index.m3u8"
     ]
   },
   {
@@ -626,8 +765,7 @@
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/espn-ar.png",
     "urls": [
       "http://181.115.239.66:8000/play/a00n/index.m3u8",
-      "https://tv-mgmt.gtd.cl/bpk-tv/ESPN/default/index.m3u8",
-      "http://200.48.65.77:8000/play/a026",
+      "http://186.148.196.100:8000/play/a01x",
       "http://181.78.8.199:8000/play/a08y/index.m3u8",
       "http://181.78.8.199:8000/play/a0kb/index.m3u8",
       "http://181.78.8.199:8000/play/a07f/index.m3u8",
@@ -641,6 +779,7 @@
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/espn-ar.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0bl/index.m3u8",
+      "http://186.148.196.100:8000/play/a01x",
       "http://181.115.239.66:8000/play/a00n/index.m3u8",
       "https://tv-mgmt.gtd.cl/bpk-tv/ESPN/default/index.m3u8",
       "http://200.48.65.77:8000/play/a026",
@@ -656,8 +795,6 @@
     "group": "Deportes",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/espn-ar.png",
     "urls": [
-      "http://181.115.239.66:8000/play/a00n/index.m3u8",
-      "https://tv-mgmt.gtd.cl/bpk-tv/ESPN/default/index.m3u8",
       "http://200.48.65.77:8000/play/a026",
       "http://181.78.8.199:8000/play/a08y/index.m3u8",
       "http://181.78.8.199:8000/play/a0kb/index.m3u8",
@@ -667,13 +804,35 @@
     ]
   },
   {
-    "name": "ESPN 2",
+    "name": "ESPN 2 ARG",
     "group": "Deportes",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-2-us.png",
     "urls": [
       "http://45.188.229.33:8000/play/a1ab/index.m3u8?hls",
+      "http://181.78.8.199:8000/play/a0ka/index.m3u8",
+      "http://190.61.47.54:8000/play/a005/index.m3u8",
+      "http://191.97.49.82:8001/play/a00j/index.m3u8"
+    ]
+  },
+  {
+    "name": "ESPN 2 CL",
+    "group": "Deportes",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-2-us.png",
+    "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/ESPN2/default/index.m3u8",
       "http://200.48.65.77:8000/play/a012",
+      "http://181.78.8.199:8000/play/a0ka/index.m3u8",
+      "http://190.61.47.54:8000/play/a005/index.m3u8",
+      "http://191.97.49.82:8001/play/a00j/index.m3u8"
+    ]
+  },
+  {
+    "name": "ESPN 2 COL",
+    "group": "Deportes",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-2-us.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a012",
+      "http://186.148.196.100:8000/play/a01i"
       "http://181.78.8.199:8000/play/a08z/index.m3u8",
       "http://181.78.8.199:8000/play/a0ka/index.m3u8",
       "http://190.61.47.54:8000/play/a005/index.m3u8",
@@ -740,7 +899,7 @@
   {
     "name": "ESPN 7",
     "group": "Deportes",
-    "logoUrl": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png",
     "urls": [
       "http://181.78.14.26:4000/play/a042/index.m3u8",
       "http://181.78.8.199:8000/play/a08o/index.m3u8",
@@ -772,7 +931,7 @@
   {
     "name": "Fox Sports",
     "group": "Deportes",
-    "logoUrl": "http://redworld.pro:8880/images/6dc7503c4fbdb327b24ffc5318ae0f7a.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-ar.png",
     "urls": [
       "http://158.172.155.130:8000/play/a09x/index.m3u8"
     ]
@@ -780,7 +939,7 @@
   {
     "name": "Fox Sports 2",
     "group": "Deportes",
-    "logoUrl": "http://redworld.pro:8880/images/6dc7503c4fbdb327b24ffc5318ae0f7a.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-2-ar.png",
     "urls": [
       "http://45.188.229.33:8000/play/a1ae/index.m3u8?hls",
       "http://181.209.37.74:8001/play/a09b/index.m3u8?token=miguel2026"
@@ -789,17 +948,9 @@
   {
     "name": "Fox Sports 3",
     "group": "Deportes",
-    "logoUrl": "http://redworld.pro:8880/images/6dc7503c4fbdb327b24ffc5318ae0f7a.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-3-ar.png",
     "urls": [
       "http://181.209.80.115:8000/play/fox_sports_3_hd"
-    ]
-  },
-  {
-    "name": "Fox Sport Premium Chile",
-    "group": "Deportes",
-    "logoUrl": "http://redworld.pro:8880/images/6dc7503c4fbdb327b24ffc5318ae0f7a.png",
-    "urls": [
-      "http://191.97.61.32:8000/play/a06f/index.m3u8"
     ]
   },
   {
@@ -837,15 +988,16 @@
   {
     "name": "TNT Sports CL",
     "group": "Deportes",
-    "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_sports-mediano.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png",
     "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/CDF/default/index.m3u8"
+      "https://tv-mgmt.gtd.cl/bpk-tv/CDF/default/index.m3u8",
+      "http://191.97.61.32:8000/play/a06f/index.m3u8"
     ]
   },
   {
     "name": "TNT Sports Premium CL",
     "group": "Deportes",
-    "logoUrl": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-sports-premium-lam.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/CDF_HD/default/index.m3u8",
       "https://tv-mgmt.gtd.cl/bpk-tv/CDFPRE/default/index.m3u8",
@@ -981,190 +1133,22 @@
     ]
   },
   {
-    "name": "MTV",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://181.78.88.113:9800/play/a0gs/index.m3u8",
-      "https://tv-mgmt.gtd.cl/bpk-tv/MTV/default/index.m3u8",
-      "http://38.56.98.110:8050/play/a03n/index.m3u8",
-      "http://191.97.61.32:8000/play/a067/index.m3u8",
-      "https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8",
-      "http://181.78.8.199:8000/play/a0i4/index.m3u8",
-      "http://190.108.83.69:8000/play/a03a",
-      "http://45.188.229.33:8000/play/a1eq/index.m3u8"
-    ]
-  },
-  {
-    "name": "MTV Flow Latino",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
-    ]
-  },
-  {
-    "name": "Telehit",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a010"
-    ]
-  },
-  {
-    "name": "Telehit Musica",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a018"
-    ]
-  },
-  {
-    "name": "HTV",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/HTV/default/index.m3u8"
-    ]
-  },
-  {
-    "name": "VClassicTV",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a01y",
-      "http://38.210.3.64:8090/play/a0kd/index.m3u8?hls"
-    ]
-  },
-  {
-    "name": "RumbaTV",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a01z"
-    ]
-  },
-  {
-    "name": "Portal Fox Mix",
-    "group": "Musica",
-    "logoUrl": "https://www.portalfoxmix.cl/radioenvivo/images/recta-pfm-tv.png",
-    "urls": [
-      "https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8"
-    ]
-  },
-  {
-    "name": "Viva Latino",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://stream.mcquack.net/285/index.m3u8"
-    ]
-  },
-  {
-    "name": "Vevo Latino",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "name": "Radio M2o",
-    "group": "Musica",
-    "logoUrl": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f12080cb1fe8a90df78e425df3f7a6d3.webp",
-    "urls": [
-      "https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u"
-    ]
-  },
-  {
-    "name": "Music Box Classic",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://88.212.15.50/live/mb_classic/index.m3u8"
-    ]
-  },
-  {
-    "name": "Music Box Dance",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://88.212.15.50/live/mb_dance/index.m3u8"
-    ]
-  },
-  {
-    "name": "Music Box Hits",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://88.212.15.50/live/mb_hits/index.m3u8"
-    ]
-  },
-  {
-    "name": "Music Box Sexy",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://88.212.15.50/live/mb_sexy/index.m3u8"
-    ]
-  },
-  {
-    "name": "Mi Musica Hits",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://191.97.49.82:8001/play/a00x/index.m3u8"
-    ]
-  },
-  {
-    "name": "Mi Musica Reggaeton",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://181.78.12.119:16123/play/ch53/index.m3u8",
-      "http://191.97.49.82:8001/play/a00w/index.m3u8"
-    ]
-  },
-  {
-    "name": "Mi Musica Romantica",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://181.78.12.119:16123/play/ch54/index.m3u8"
-    ]
-  },
-  {
-    "name": "Mi Musica Salsa",
-    "group": "Musica",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://181.78.12.119:16123/play/ch55/index.m3u8"
-    ]
-  },
-  {
-    "name": "TVR",
-    "group": "Musica",
-    "logoUrl": "https://media.cms-mspress.com/tenant/5f4534bd9d9a9e5e37ecdd8a/mediaLibrary/photo/0f104acc-6fb2-4629-b468-b5e8231ff2e3-extra-large-standard-q100.webp",
-    "urls": [
-      "http://181.78.88.113:9800/play/a0at/index.m3u8"
-    ]
-  },
-  {
     "name": "Discovery",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/discovery-channel-es.png",
     "urls": [
       "http://38.56.98.110:8050/play/a037/index.m3u8",
       "http://45.188.229.33:8000/play/a103/index.m3u8",
       "http://45.188.229.33:8000/play/a1dk/index.m3u8",
       "http://200.48.65.77:8000/play/a00j",
-      "http://45.188.229.33:8000/play/a1ds/index.m3u8"
+      "http://45.188.229.33:8000/play/a1ds/index.m3u8",
+      "http://38.226.49.253:8000/play/a05s/index.m3u8?hls"
     ]
   },
   {
     "name": "Discovery Theater",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-theater-hd-lam.png",
     "urls": [
       "http://191.97.61.32:8000/play/a06b/index.m3u8",
       "http://190.108.83.69:8000/play/a03e",
@@ -1175,18 +1159,19 @@
   {
     "name": "Discovery World",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-world-hd-ar.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0bq/index.m3u8",
       "http://190.108.83.69:8000/play/a036",
       "http://38.56.98.110:8050/play/a04u/index.m3u8",
-      "http://38.52.200.209:8000/play/a05i/index.m3u8"
+      "http://38.52.200.209:8000/play/a05i/index.m3u8",
+      "http://38.226.49.253:8000/play/a07d/index.m3u8?hls"
     ]
   },
   {
     "name": "Discovery Turbo",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-turbo-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/TURBO/default/index.m3u8",
       "http://200.48.65.77:8000/play/a00n",
@@ -1196,7 +1181,7 @@
   {
     "name": "Animal Planet",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/animal-planet-ar.png",
     "urls": [
       "http://200.48.65.77:8000/play/a00p",
       "http://181.78.8.199:8000/play/a0by/index.m3u8"
@@ -1205,7 +1190,7 @@
   {
     "name": "Natgeo",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": " https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/national-geographic-pl.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/NATGEO/default/index.m3u8",
       "http://200.48.65.77:8000/play/a02e",
@@ -1214,13 +1199,14 @@
       "http://191.97.49.82:8001/play/a00h/index.m3u8",
       "http://181.209.37.74:8001/play/a09f/index.m3u8?token=miguel2026",
       "http://45.188.229.33:8000/play/a12n/index.m3u8",
-      "http://45.188.229.33:8000/play/a1iz/index.m3u8"
+      "http://45.188.229.33:8000/play/a1iz/index.m3u8",
+      "http://186.148.196.100:8000/play/a01o"
     ]
   },
   {
     "name": "History",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/history-channel-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/HISTORY/default/index.m3u8",
       "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
@@ -1234,7 +1220,7 @@
   {
     "name": "History 2",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/history-channel-2-lam.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/H2/default/index.m3u8",
       "http://200.48.65.77:8000/play/a013",
@@ -1244,15 +1230,16 @@
   {
     "name": "Love Nature",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png",
     "urls": [
-      "http://200.48.65.77:8000/play/a02f"
+      "http://200.48.65.77:8000/play/a02f",
+      "http://186.148.196.100:8000/play/a00b"
     ]
   },
   {
     "name": "ID",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/investigation-discovery-id-int.png",
     "urls": [
       "http://200.48.65.77:8000/play/a00i",
       "https://tv-mgmt.gtd.cl/bpk-tv/ID/default/index.m3u8",
@@ -1265,7 +1252,7 @@
   {
     "name": "NatureTime",
     "group": "Documentales",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/nature-vod.png",
     "urls": [
       "https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8"
     ]
@@ -1273,16 +1260,31 @@
   {
     "name": "E!",
     "group": "Estilo de vida",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/e-entertainment-au.png",
     "urls": [
       "http://200.48.65.77:8000/play/a003",
       "http://181.78.8.199:8000/play/a0ks/index.m3u8"
     ]
   },
   {
+    "name": "MTV",
+    "group": "Musica",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-in.png",
+    "urls": [
+      "http://181.78.88.113:9800/play/a0gs/index.m3u8",
+      "https://tv-mgmt.gtd.cl/bpk-tv/MTV/default/index.m3u8",
+      "http://38.56.98.110:8050/play/a03n/index.m3u8",
+      "http://191.97.61.32:8000/play/a067/index.m3u8",
+      "https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8",
+      "http://181.78.8.199:8000/play/a0i4/index.m3u8",
+      "http://190.108.83.69:8000/play/a03a",
+      "http://45.188.229.33:8000/play/a1eq/index.m3u8"
+    ]
+  },
+  {
     "name": "TLC",
     "group": "Estilo de vida",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tlc-ar.png",
     "urls": [
       "http://200.48.65.77:8000/play/a00k",
       "http://38.134.250.110:8000/play/a00n/index.m3u8",
@@ -1292,7 +1294,7 @@
   {
     "name": "Discovery H&H",
     "group": "Estilo de vida",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-home-and-health-lam.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0eo/index.m3u8",
       "http://181.78.8.199:8000/play/a071/index.m3u8",
@@ -1302,7 +1304,7 @@
   {
     "name": "Food Network",
     "group": "Estilo de vida",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/food-network-ar.png",
     "urls": [
       "http://200.48.65.77:8000/play/a00m",
       "http://181.78.88.113:9800/play/a09q/index.m3u8"
@@ -1311,20 +1313,36 @@
   {
     "name": "Gourmet",
     "group": "Estilo de vida",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-gourmet-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/GOURMET/default/index.m3u8",
       "http://181.78.88.113:9800/play/a09y/index.m3u8",
       "http://200.48.65.77:8000/play/a02g",
-      "http://38.56.98.110:8050/play/a03b/index.m3u8"
+      "http://38.56.98.110:8050/play/a03b/index.m3u8",
+      "http://38.226.49.253:8000/play/a05w/index.m3u8?hls",
+      "http://186.148.196.100:8000/play/a01f"
     ]
   },
   {
     "name": "HOLA TV",
     "group": "Estilo de vida",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hola-tv-ar.png",
     "urls": [
-      "http://45.188.229.33:8000/play/a1im/index.m3u8"
+      "http://45.188.229.33:8000/play/a1im/index.m3u8",
+      "http://38.226.49.253:8000/play/a06j/index.m3u8?hls"
+    ]
+  },
+  {
+    "name": "Las Estrellas",
+    "group": "Otros Países",
+    "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png",
+    "urls": [
+      "http://181.78.88.113:9800/play/a089/index.m3u8",
+      "http://200.48.65.77:8000/play/a01l",
+      "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
+      "http://38.210.3.64:8090/play/a0o6/index.m3u8?hls",
+      "http://45.188.229.33:8000/play/a1j3/index.m3u8",
+      "http://186.148.196.100:8000/play/a01g"
     ]
   },
   {
@@ -1332,18 +1350,21 @@
     "group": "Cine y Series",
     "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png",
     "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/HBO/default/index.m3u8",
       "http://181.78.88.113:9800/play/a0fk/index.m3u8",
       "http://200.48.65.77:8000/play/a01x",
       "http://200.48.65.77:8000/play/a004",
       "http://190.108.83.69:8000/play/a035",
-      "http://38.56.98.110:8050/play/a0bu/index.m3u8"
+      "http://38.56.98.110:8050/play/a0bu/index.m3u8",
+      "http://38.226.49.253:8000/play/a067/index.m3u8?hls"
     ]
   },
   {
     "name": "HBO 2",
     "group": "Cine y Series",
-    "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_2_latinoamerica-mediano.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-2-ar.png,
     "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/HBO2/default/index.m3u8",
       "http://181.78.88.113:9800/play/a0fk/index.m3u8",
       "http://45.189.151.7:8000/play/a06v/index.m3u8",
       "http://181.78.88.113:9800/play/a0fb/index.m3u8"
@@ -1369,7 +1390,7 @@
   {
     "name": "HBO Pop",
     "group": "Cine y Series",
-    "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_pop-mediano.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-pop-ar.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0bv/index.m3u8",
       "http://200.59.191.177:8000/play/a0qv/index.m3u8?hls",
@@ -1381,7 +1402,7 @@
   {
     "name": "HBO Signature",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-signature-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/HBOSIGN/default/index.m3u8"
     ]
@@ -1403,7 +1424,8 @@
       "http://181.78.88.113:9800/play/a08a/index.m3u8",
       "http://190.108.83.69:8000/play/a03x",
       "http://38.56.98.110:8050/play/a046/index.m3u8",
-      "http://45.188.229.33:8000/play/a13m/index.m3u8"
+      "http://45.188.229.33:8000/play/a13m/index.m3u8",
+      "http://38.226.49.253:8000/play/a07v/index.m3u8?hls"
     ]
   },
   {
@@ -1426,14 +1448,16 @@
   {
     "name": "Sony Channel",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/sony-channel-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/1583/default/index.m3u8",
       "http://200.48.65.77:8000/play/a02r",
       "http://181.78.8.199:8000/play/a0e6/index.m3u8",
       "http://181.78.8.199:8000/play/a0k6/index.m3u8",
       "http://190.108.83.69:8000/play/a04a",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/49.m3u8"
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/49.m3u8",
+      "http://38.226.49.253:8000/play/a060/index.m3u8?hls",
+      "http://186.148.196.100:8000/play/a01q"
     ]
   },
   {
@@ -1454,7 +1478,7 @@
   {
     "name": "Universal TV",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/universal-tv-ar.png",
     "urls": [
       "http://158.172.155.130:8000/play/a0e0/index.m3u8",
       "http://200.48.65.77:8000/play/a02p",
@@ -1481,7 +1505,7 @@
   {
     "name": "TNT Series",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-series-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/TNTS/default/index.m3u8",
       "http://181.78.88.113:9800/play/a0bo/index.m3u8",
@@ -1489,13 +1513,14 @@
       "http://190.108.83.69:8000/play/a034",
       "http://38.210.3.64:8090/play/a0ix/index.m3u8?hls",
       "http://38.56.98.110:8050/play/a04s/index.m3u8",
-      "http://181.209.37.74:8001/play/a08c/index.m3u8?token=miguel2026"
+      "http://181.209.37.74:8001/play/a08c/index.m3u8?token=miguel2026",
+      "http://38.226.49.253:8000/play/a05y/index.m3u8?hls"
     ]
   },
   {
     "name": "TNT Novelas",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/TBS/default/index.m3u8",
       "http://181.78.88.113:9800/play/a0gg/index.m3u8",
@@ -1515,13 +1540,14 @@
       "https://tv-mgmt.gtd.cl/bpk-tv/CMDY/default/index.m3u8",
       "https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8",
       "http://190.108.83.69:8000/play/a02z",
-      "http://158.172.155.130:8000/play/a00f/index.m3u8"
+      "http://158.172.155.130:8000/play/a00f/index.m3u8",
+      "http://186.148.196.100:8000/play/a02x"
     ]
   },
   {
     "name": "A&E",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a-and-e-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/AE/default/index.m3u8",
       "http://181.78.88.113:9800/play/a09w/index.m3u8",
@@ -1535,7 +1561,7 @@
   {
     "name": "AMC Series",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png",
     "urls": [
       "http://200.48.65.77:8000/play/a02m",
       "http://158.172.155.130:8000/play/a006/index.m3u8",
@@ -1547,7 +1573,7 @@
   {
     "name": "Lifetime",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/lifetime-ar.png",
     "urls": [
       "http://200.48.65.77:8000/play/a02h",
       "http://181.78.8.199:8000/play/a0cr/index.m3u8"
@@ -1556,7 +1582,7 @@
   {
     "name": "Pasiones",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/pasiones-ar.png",
     "urls": [
       "http://181.78.88.113:9800/play/a09k/index.m3u8",
       "http://200.48.65.77:8000/play/a00q",
@@ -1611,13 +1637,23 @@
       "http://191.97.49.82:8001/play/a00j/index.m3u8",
       "http://158.172.155.130:8000/play/a005/index.m3u8",
       "http://38.56.98.110:8050/play/a04t/index.m3u8",
-      "http://45.188.229.33:8000/play/a10h/index.m3u8"
+      "http://45.188.229.33:8000/play/a10h/index.m3u8",
+      "http://38.226.49.253:8000/play/a07c/index.m3u8?hls"
+    ]
+  },
+  {
+    "name": "DHE",
+    "group": "Cine y Series",
+    "logoUrl": "https://ww2.movistar.cl/modalcanales/img/logos/hd-pro/peliculas-series/pro-45.jpg",
+    "urls": [
+      "http://181.224.255.210:8001/play/a0nt/index.m3u8?hls",
+      "http://186.148.196.100:8000/play/a02v"
     ]
   },
   {
     "name": "Europa Europa",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/europa-europa-ar.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/184/default/index.m3u8",
       "http://45.188.229.33:8000/play/a1d4/index.m3u8"
@@ -1626,7 +1662,7 @@
   {
     "name": "FMH Family",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://fmh.la/img/logo_family.png",
     "urls": [
       "http://200.48.65.77:8000/play/a02u",
       "http://181.78.8.199:8000/play/a06u/index.m3u8"
@@ -1635,7 +1671,7 @@
   {
     "name": "WeST",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/western-tv-vod.png",
     "urls": [
       "http://191.97.49.82:8001/play/a00r/index.m3u8"
     ]
@@ -1698,7 +1734,8 @@
       "http://191.97.49.82:8001/play/a001/index.m3u8",
       "http://191.97.49.82:8001/play/a00d/index.m3u8",
       "http://38.210.3.64:8090/play/a0iy/index.m3u8?hls",
-      "http://45.188.229.33:8000/play/a107/index.m3u8"
+      "http://45.188.229.33:8000/play/a107/index.m3u8",
+      "http://38.226.49.253:8000/play/a05z/index.m3u8?hls"
     ]
   },
   {
@@ -1710,7 +1747,8 @@
       "http://200.48.65.77:8000/play/a01u",
       "http://190.108.83.69:8000/play/a033",
       "http://38.56.98.110:8050/play/a03l/index.m3u8",
-      "http://45.188.229.33:8000/play/a1jn/index.m3u8"
+      "http://45.188.229.33:8000/play/a1jn/index.m3u8",
+      "http://38.226.49.253:8000/play/a066/index.m3u8?hls"
     ]
   },
   {
@@ -1723,14 +1761,6 @@
     ]
   },
   {
-    "name": "MAX",
-    "group": "Cine y Series",
-    "logoUrl": "https://gia.tv/streams/pptv/208138.png?1785464177",
-    "urls": [
-      "https://live20.bozztv.com/giatvplayout7/giatv-208730/playlist.m3u8"
-    ]
-  },
-  {
     "name": "Studio Universal",
     "group": "Cine y Series",
     "logoUrl": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-StudioUniversal.png?raw=true",
@@ -1740,13 +1770,14 @@
       "http://200.48.65.77:8000/play/a02o",
       "http://187.102.210.46/universo/index.m3u8",
       "http://181.78.8.199:8000/play/a09w/index.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8"
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8",
+      "http://38.226.49.253:8000/play/a0gs/index.m3u8?hls"
     ]
   },
   {
     "name": "Golden",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/golden-mx.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0fb/index.m3u8",
       "http://200.48.65.77:8000/play/a02k",
@@ -1754,6 +1785,7 @@
       "http://200.48.65.77:8000/play/a02l",
       "http://181.78.8.199:8000/play/a0km/index.m3u8",
       "http://38.56.98.110:8050/play/a05r/index.m3u8",
+      "http://38.226.49.253:8000/play/a03j/index.m3u8?hls",
       "http://138.59.177.78:9999/play/a0l7/index.m3u8"
     ]
   },
@@ -1769,7 +1801,7 @@
   {
     "name": "Golden Premier",
     "group": "Cine y Series",
-    "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/d/d3/Golden_Premier.svg/revision/latest?cb=20260408181933",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/golden-premier-mx.png",
     "urls": [
       "http://138.59.177.78:9999/play/a0l7/index.m3u8"
     ]
@@ -1777,7 +1809,7 @@
   {
     "name": "Sony Movies",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sony-movies-us.png,
     "urls": [
       "http://200.48.65.77:8000/play/a02q",
       "https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8"
@@ -1814,7 +1846,7 @@
   {
     "name": "De Peliculas",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/de-pelicula-mx.png",
     "urls": [
       "http://181.78.8.199:8000/play/a0at/index.m3u8",
       "http://200.48.65.77:8000/play/a02j"
@@ -1839,7 +1871,7 @@
   {
     "name": "Pluto Romance",
     "group": "Cine y Series",
-    "logoUrl": "https://i.blogs.es/fa2459/1366_2000romantic/450_1000.jpeg",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/pluto-tv-romance-vod-us.png",
     "urls": [
       "https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8"
     ]
@@ -1863,7 +1895,7 @@
   {
     "name": "Distrito Comedia",
     "group": "Cine y Series",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/distrito-comedia-mx.png",
     "urls": [
       "http://200.48.65.77:8000/play/a011"
     ]
@@ -1875,5 +1907,13 @@
     "urls": [
       "http://23.153.217.158:8080/998411519tv/pa9qnqi/281253"
     ]
-  }
+  },
+   {
+    "name": "Yo soy Betty la fea",
+    "group": "24/7 🇺🇸",
+    "logoUrl": "https://m.media-amazon.com/images/S/pv-target-images/b55b8807ca03e0c2e01aac6710aa1ecf0c2039d973a61835907b7382301eb323.jpg",
+    "urls": [
+      "http://mundo2.pro/live/iker12/iker12/452451.ts"
+    ]
+  },
 ]
