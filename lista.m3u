@@ -118,6 +118,8 @@
     "group": "Infantiles",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cartoon-network-ar.png",
     "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/CARTOON/default/index.m3u8",
+      "http://45.188.229.33:8000/play/a1de/index.m3u8",
       "https://cdn4.eco.cdn.moderntv.eu/econocable/stream/CARTOON_NETWORK/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DCARTOON_NETWORK_stream_mu&_cdn_session=4152516235&_cdn_token=ee8d6c676d10a0a99f2f042f0187fad75f3eede6",
       "http://181.78.88.113:9800/play/a085/index.m3u8"    
     ]
