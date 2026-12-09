@@ -1352,13 +1352,10 @@
     "group": "Cine y Series",
     "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png",
     "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/HBO/default/index.m3u8",
+      "http://38.226.49.253:8000/play/a067/index.m3u8?hls"
       "http://181.78.88.113:9800/play/a0fk/index.m3u8",
-      "http://200.48.65.77:8000/play/a01x",
       "http://200.48.65.77:8000/play/a004",
       "http://190.108.83.69:8000/play/a035",
-      "http://38.56.98.110:8050/play/a0bu/index.m3u8",
-      "http://38.226.49.253:8000/play/a067/index.m3u8?hls"
     ]
   },
   {
