@@ -176,7 +176,7 @@
   },
   {
     "name": "Adult Swim",
-    "group": "Cine y Series",
+    "group": "Infantiles",
     "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/canada/adult-swim-ca.png?raw=true",
     "urls": [
       "http://45.188.229.33:8000/play/a1dp/index.m3u8?hls",
@@ -185,7 +185,7 @@
   },
   {
     "name": "Telefe",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://clarovideocdn9.clarovideo.net/PELICULAS/TELEFE/EXPORTACION_WEB/SS/TELEFE_t-290x163.png",
     "urls": [
       "http://181.209.80.115:8000/play/telefe_hd",
@@ -200,7 +200,7 @@
   },
   {
     "name": "El Trece",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/eltrece-ar.png",
     "urls": [
       "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
@@ -209,7 +209,7 @@
   },
   {
     "name": "El Nueve",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/elnueve-ar.png",
     "urls": [
       "http://181.115.239.66:8000/play/a00k/index.m3u8",
@@ -218,7 +218,7 @@
   },
   {
     "name": "América TV",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/america-ar.png",
     "urls": [
       "http://45.188.229.33:8000/play/a1a4/index.m3u8?hls",
@@ -227,7 +227,7 @@
   },
   {
     "name": "TV Publica",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://88producciones.com.ar/wp-content/uploads/2021/07/88Prensa_logos-TVPublica2.png",
     "urls": [
       "http://181.209.80.115:8000/play/tv_publica_hd"
@@ -235,7 +235,7 @@
   },
   {
     "name": "Net TV",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://clarovideocdn9.clarovideo.net/PELICULAS/NETTV/EXPORTACION_WEB/SS/NETTV_t-290x163.png",
     "urls": [
       "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8"
@@ -243,7 +243,7 @@
   },
   {
     "name": "TN",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tn-todo-noticias-ar.png",
     "urls": [
       "http://45.188.229.33:8000/play/a1a3/index.m3u8?hls",
@@ -254,7 +254,7 @@
   },
   {
     "name": "C5N",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/c5n-ar.png",
     "urls": [
       "http://45.134.141.161:2200/ARG/C5N/index.m3u8"
@@ -262,7 +262,7 @@
   },
   {
     "name": "A24",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a24-ar.png",
     "urls": [
       "http://181.209.80.115:8000/play/a24",
@@ -271,7 +271,7 @@
   },
   {
     "name": "Canal 26",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/canal-26-ar.png",
     "urls": [
       "http://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
@@ -280,7 +280,7 @@
   },
   {
     "name": "LN+",
-    "group": "Argentina",
+    "group": "Argentina 🇦🇷",
     "logoUrl": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true",
     "urls": [
       "http://lotv.plus:80/play/tPApH_2y8rfTM5JTOBjBg2LpEa-1pXbJFz4yOFcEKOTvrVJC4lPN2kxcRbyA66hz/ts"
@@ -288,7 +288,7 @@
   },
   {
     "name": "TVR",
-    "group": "Musica",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://media.cms-mspress.com/tenant/5f4534bd9d9a9e5e37ecdd8a/mediaLibrary/photo/0f104acc-6fb2-4629-b468-b5e8231ff2e3-extra-large-standard-q100.webp",
     "urls": [
       "http://181.78.88.113:9800/play/a0at/index.m3u8"
@@ -296,7 +296,7 @@
   },
   {
     "name": "TV+",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://entel.cdn.modyo.com/libraries/recursos/src/icon-lit/canales/tv-plus.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/TVMAS/default/index.m3u8"
@@ -304,7 +304,7 @@
   },
   {
     "name": "La Red",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/la-red.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8",
@@ -313,7 +313,7 @@
   },
   {
     "name": "UCV TV",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://i.imgur.com/2VL4Pts.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/UCV/default/index.m3u8",
@@ -322,7 +322,7 @@
   },
   {
     "name": "TVN",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tvn.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/TVNCHILE/default/index.m3u8",
@@ -337,7 +337,7 @@
   },
   {
     "name": "Mega",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/mega.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/MEGA/default/index.m3u8",
@@ -348,7 +348,7 @@
   },
   {
     "name": "Mega 2",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/mega.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0ai/index.m3u8"
@@ -356,7 +356,7 @@
   },
   {
     "name": "CHV",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/CHV/default/index.m3u8",
@@ -369,7 +369,7 @@
   },
   {
     "name": "Canal 13",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/canal13.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/C13/default/index.m3u8",
@@ -382,7 +382,7 @@
   },
   {
     "name": "TV Chile",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tvn.png",
     "urls": [
       "https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8"
@@ -390,7 +390,7 @@
   },
   {
     "name": "T13",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/chile/t13-cl.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0aj/index.m3u8"
@@ -398,7 +398,7 @@
   },
   {
     "name": "VIA X",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://canalviax.com/wp-content/uploads/elementor/thumbs/01_VIAX-rmdutezq85p9mwoo412l5fq0qauhn8k4slypbyl0a4.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/VIAX/default/index.m3u8",
@@ -407,7 +407,7 @@
   },
   {
     "name": "T13",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://i.imgur.com/PktzDCH.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/T13/default/index.m3u8",
@@ -416,7 +416,7 @@
   },
   {
     "name": "24 Horas",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/24-horas.png",
     "urls": [
       "http://181.78.88.113:9800/play/a09o/index.m3u8",
@@ -425,7 +425,7 @@
   },
   {
     "name": "CNN Chile",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/CNN-Chile-en-vivo-Online-1.png?zoom=3&resize=324%2C235&ssl=1",
     "urls": [
       "http://181.78.88.113:9800/play/a0ct/index.m3u8",
@@ -434,7 +434,7 @@
   },
   {
     "name": "CHV Noticias",
-    "group": "Chile",
+    "group": "Chile 🇨🇱",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/CHV_Noticias_2018.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/PARAMOUNT/default/index.m3u8"
@@ -442,7 +442,7 @@
   },
     {
     "name": "Azteca",
-    "group": "Otros Países",
+    "group": "Otros Países 🇲🇽",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-mx.png",
     "urls": [
       "http://200.48.65.77:8000/play/a01r",
@@ -453,7 +453,7 @@
   },
   {
     "name": "RCN Colombia",
-    "group": "Otros Países",
+    "group": "Otros Países 🇨🇴",
     "logoUrl": "https://www.asomedios.com/wp-content/uploads/2017/08/logo-rcn.png",
     "urls": [
       "http://181.78.8.199:8000/play/a09l/index.m3u8",
@@ -462,7 +462,7 @@
   },
   {
     "name": "Caracol",
-    "group": "Otros Países",
+    "group": "Otros Países 🇨🇴",
     "logoUrl": "https://i.imgur.com/iiecqdd.png",
     "urls": [
       "http://181.78.8.199:8000/play/a0hw/index.m3u8",
@@ -471,7 +471,7 @@
   },
   {
     "name": "TVS Venezuela",
-    "group": "Otros Países",
+    "group": "Otros Países 🇻🇪",
     "logoUrl": "https://i.imgur.com/iiecqdd.png",
     "urls": [
       "http://38.210.3.64:8090/play/a0lr/index.m3u8?hls"
@@ -479,7 +479,7 @@
   },
   {
     "name": "Antena 3 España",
-    "group": "Otros Países",
+    "group": "Otros Países 🇪🇸",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/antena-3-es.png",
     "urls": [
       "https://tv-mgmt.gtd.cl/bpk-tv/ANTENA3/default/index.m3u8"
@@ -487,22 +487,13 @@
   },
   {
     "name": "Univisión",
-    "group": "Otros Países",
+    "group": "Otros Países 🇺🇸",
     "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/univision-us.png",
     "urls": [
       "http://181.78.8.199:8000/play/a0at/index.m3u8",
       "http://181.78.8.199:8000/play/a0kn/index.m3u8",
       "http://200.48.65.77:8000/play/a00x",
       "http://186.148.196.100:8000/play/a01p"
-    ]
-  },
-  {
-    "name": "TLN",
-    "group": "Otros Países",
-    "logoUrl": "https://i.imgur.com/iiecqdd.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a00y",
-      "http://181.78.8.199:8000/play/a0k8/index.m3u8"
     ]
   },
   {
@@ -515,7 +506,7 @@
   },
   {
     "name": "CNN en Español",
-    "group": "Noticias",
+    "group": "Noticias 🇺🇸",
     "logoUrl": "https://cdn.mitvstatic.com/channels/ar_cnn-en-espanol_m.png",
     "urls": [
       "http://181.78.88.113:9800/play/a0a7/index.m3u8",
@@ -526,7 +517,7 @@
   },
   {
     "name": "CNN Internacional",
-    "group": "Noticias",
+    "group": "Noticias 🇺🇸",
     "logoUrl": "https://cdn.mitvstatic.com/channels/ar_cnn-en-espanol_m.png",
     "urls": [
       "http://181.78.8.199:8000/play/a0jg/index.m3u8",
@@ -1348,6 +1339,179 @@
     ]
   },
   {
+    "name": "Central Comedy",
+    "group": "Cine y Series",
+    "logoUrl": "https://logos-world.net/wp-content/uploads/2022/06/Comedy-Central-Productions-Logo.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a01f",
+      "https://tv-mgmt.gtd.cl/bpk-tv/CMDY/default/index.m3u8",
+      "https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8",
+      "http://190.108.83.69:8000/play/a02z",
+      "http://158.172.155.130:8000/play/a00f/index.m3u8",
+      "http://186.148.196.100:8000/play/a02x"
+    ]
+  },
+  {
+    "name": "A&E",
+    "group": "Cine y Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a-and-e-ar.png",
+    "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/AE/default/index.m3u8",
+      "http://181.78.88.113:9800/play/a09w/index.m3u8",
+      "http://200.48.65.77:8000/play/a01s",
+      "http://181.78.8.199:8000/play/a0k0/index.m3u8",
+      "http://190.108.83.69:8000/play/a02y",
+      "http://38.56.98.110:8050/play/a039/index.m3u8",
+      "http://45.188.229.33:8000/play/a12n/index.m3u8"
+    ]
+  },
+  {
+    "name": "AMC Series",
+    "group": "Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a02m",
+      "http://158.172.155.130:8000/play/a006/index.m3u8",
+      "http://181.209.37.74:8001/play/a075/index.m3u8?token=miguel2026",
+      "http://191.97.61.32:8000/play/a065/index.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/42.m3u8"
+    ]
+  },
+  {
+    "name": "Lifetime",
+    "group": "Cine y Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/lifetime-ar.png",
+    "urls": [
+      "http://200.48.65.77:8000/play/a02h",
+      "http://181.78.8.199:8000/play/a0cr/index.m3u8"
+    ]
+  },
+  {
+    "name": "Pasiones",
+    "group": "Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/pasiones-ar.png",
+    "urls": [
+      "http://181.78.88.113:9800/play/a09k/index.m3u8",
+      "http://200.48.65.77:8000/play/a00q",
+      "http://190.108.83.69:8000/play/a03h",
+      "http://38.56.98.110:8050/play/a02n/index.m3u8",
+      "http://45.188.229.33:8000/play/a136/index.m3u8",
+      "http://181.78.88.113:9800/play/a09k/index.m3u8",
+      "http://191.97.61.32:8000/play/a06e/index.m3u8",
+      "http://38.210.3.64:8090/play/a0kb/index.m3u8?hls"
+    ]
+  },
+  {
+    "name": "TLN",
+    "group": "Series",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "urls": [
+      "http://200.48.65.77:8000/play/a00y",
+      "http://181.78.8.199:8000/play/a0k8/index.m3u8"
+    ]
+  },
+  {
+    "name": "Kanal D Drama",
+    "group": "Series",
+    "logoUrl": "https://kanalddrama.com/images/logo.png",
+    "urls": [
+      "http://181.78.88.113:9800/play/a0el/index.m3u8"
+    ]
+  },
+  {
+    "name": "TNT Novelas",
+    "group": "Cine y Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png",
+    "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/TBS/default/index.m3u8",
+      "http://181.78.88.113:9800/play/a0gg/index.m3u8",
+      "http://190.108.83.69:8000/play/a038",
+      "http://38.56.98.110:8050/play/a04w/index.m3u8",
+      "http://181.78.8.199:8000/play/a0bq/index.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/57.m3u8",
+      "http://45.188.229.33:8000/play/a1jm/index.m3u8"
+    ]
+  },
+  {
+    "name": "TNT Series",
+    "group": "Cine y Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-series-ar.png",
+    "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/TNTS/default/index.m3u8",
+      "http://181.78.88.113:9800/play/a0bo/index.m3u8",
+      "http://181.78.197.59:8000/play/a085/index.m3u8",
+      "http://190.108.83.69:8000/play/a034",
+      "http://38.210.3.64:8090/play/a0ix/index.m3u8?hls",
+      "http://38.56.98.110:8050/play/a04s/index.m3u8",
+      "http://181.209.37.74:8001/play/a08c/index.m3u8?token=miguel2026",
+      "http://38.226.49.253:8000/play/a05y/index.m3u8?hls"
+    ]
+  },
+  {
+    "name": "Warner TV",
+    "group": "Cine y Series",
+    "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/warner-channel-lam.png?raw=true",
+    "urls": [
+      "http://181.78.88.113:9800/play/a0g7/index.m3u8",
+      "http://181.79.86.130:8000/play/a041/index.m3u8",
+      "http://181.78.88.113:9800/play/a0g7/index.m3u8",
+      "http://181.78.88.113:9800/play/a0eu/index.m3u8",
+      "http://200.48.65.77:8000/play/a002",
+      "http://181.78.8.199:8000/play/a0ia/index.m3u8",
+      "http://190.108.83.69:8000/play/a04b",
+      "http://38.56.98.110:8050/play/a0bv/index.m3u8",
+      "http://181.209.37.74:8001/play/a09d/index.m3u8?token=miguel2026",
+      "http://45.188.229.33:8000/play/a1in/index.m3u8"
+    ]
+  },
+  {
+    "name": "Sony Channel",
+    "group": "Cine y Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/sony-channel-ar.png",
+    "urls": [
+      "https://tv-mgmt.gtd.cl/bpk-tv/1583/default/index.m3u8",
+      "http://200.48.65.77:8000/play/a02r",
+      "http://181.78.8.199:8000/play/a0e6/index.m3u8",
+      "http://181.78.8.199:8000/play/a0k6/index.m3u8",
+      "http://190.108.83.69:8000/play/a04a",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/49.m3u8",
+      "http://38.226.49.253:8000/play/a060/index.m3u8?hls",
+      "http://186.148.196.100:8000/play/a01q"
+    ]
+  },
+  {
+    "name": "AXN",
+    "group": "Cine y Series",
+    "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/axn-ar.png?raw=true",
+    "urls": [
+      "http://181.78.14.26:4000/play/a0ak/index.m3u8",
+      "https://tv-mgmt.gtd.cl/bpk-tv/AXN/default/index.m3u8",
+      "http://38.56.98.110:8050/play/a03h/index.m3u8",
+      "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "http://200.48.65.77:8000/play/a01t",
+      "http://190.61.98.112:9999/play/a04r",
+      "http://190.108.83.69:8000/play/a04c",
+      "http://45.188.229.33:8000/play/a10b/index.m3u8"
+    ]
+  },
+  {
+    "name": "Universal TV",
+    "group": "Cine y Series",
+    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/universal-tv-ar.png",
+    "urls": [
+      "http://158.172.155.130:8000/play/a0e0/index.m3u8",
+      "http://200.48.65.77:8000/play/a02p",
+      "http://190.108.83.69:8000/play/a031",
+      "http://38.56.98.110:8050/play/a04n/index.m3u8",
+      "http://45.188.229.33:8000/play/a12m/index.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/64.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/63.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/62.m3u8",
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/65.m3u8"
+    ]
+  },
+  {
     "name": "HBO",
     "group": "Cine y Series",
     "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png",
@@ -1428,70 +1592,6 @@
     ]
   },
   {
-    "name": "Warner TV",
-    "group": "Cine y Series",
-    "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/warner-channel-lam.png?raw=true",
-    "urls": [
-      "http://181.78.88.113:9800/play/a0g7/index.m3u8",
-      "http://181.79.86.130:8000/play/a041/index.m3u8",
-      "http://181.78.88.113:9800/play/a0g7/index.m3u8",
-      "http://181.78.88.113:9800/play/a0eu/index.m3u8",
-      "http://200.48.65.77:8000/play/a002",
-      "http://181.78.8.199:8000/play/a0ia/index.m3u8",
-      "http://190.108.83.69:8000/play/a04b",
-      "http://38.56.98.110:8050/play/a0bv/index.m3u8",
-      "http://181.209.37.74:8001/play/a09d/index.m3u8?token=miguel2026",
-      "http://45.188.229.33:8000/play/a1in/index.m3u8"
-    ]
-  },
-  {
-    "name": "Sony Channel",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/sony-channel-ar.png",
-    "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/1583/default/index.m3u8",
-      "http://200.48.65.77:8000/play/a02r",
-      "http://181.78.8.199:8000/play/a0e6/index.m3u8",
-      "http://181.78.8.199:8000/play/a0k6/index.m3u8",
-      "http://190.108.83.69:8000/play/a04a",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/49.m3u8",
-      "http://38.226.49.253:8000/play/a060/index.m3u8?hls",
-      "http://186.148.196.100:8000/play/a01q"
-    ]
-  },
-  {
-    "name": "AXN",
-    "group": "Cine y Series",
-    "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/axn-ar.png?raw=true",
-    "urls": [
-      "http://181.78.14.26:4000/play/a0ak/index.m3u8",
-      "https://tv-mgmt.gtd.cl/bpk-tv/AXN/default/index.m3u8",
-      "http://38.56.98.110:8050/play/a03h/index.m3u8",
-      "http://181.78.8.199:8000/play/a0cu/index.m3u8",
-      "http://200.48.65.77:8000/play/a01t",
-      "http://190.61.98.112:9999/play/a04r",
-      "http://190.108.83.69:8000/play/a04c",
-      "http://45.188.229.33:8000/play/a10b/index.m3u8"
-    ]
-  },
-  {
-    "name": "Universal TV",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/universal-tv-ar.png",
-    "urls": [
-      "http://158.172.155.130:8000/play/a0e0/index.m3u8",
-      "http://200.48.65.77:8000/play/a02p",
-      "http://190.108.83.69:8000/play/a031",
-      "http://38.56.98.110:8050/play/a04n/index.m3u8",
-      "http://45.188.229.33:8000/play/a12m/index.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/64.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/63.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/62.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/65.m3u8"
-    ]
-  },
-  {
     "name": "USA Network",
     "group": "Cine y Series",
     "logoUrl": "https://imagenes.gatotv.com/logos/canales/oscuros/usa_network_latinoamerica-mediano.png",
@@ -1499,106 +1599,6 @@
       "http://138.59.177.78:9999/play/a0ib/index.m3u8",
       "http://200.48.65.77:8000/play/a02n",
       "https://tv-mgmt.gtd.cl/bpk-tv/SYFY/default/index.m3u8"
-    ]
-  },
-  {
-    "name": "TNT Series",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-series-ar.png",
-    "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/TNTS/default/index.m3u8",
-      "http://181.78.88.113:9800/play/a0bo/index.m3u8",
-      "http://181.78.197.59:8000/play/a085/index.m3u8",
-      "http://190.108.83.69:8000/play/a034",
-      "http://38.210.3.64:8090/play/a0ix/index.m3u8?hls",
-      "http://38.56.98.110:8050/play/a04s/index.m3u8",
-      "http://181.209.37.74:8001/play/a08c/index.m3u8?token=miguel2026",
-      "http://38.226.49.253:8000/play/a05y/index.m3u8?hls"
-    ]
-  },
-  {
-    "name": "TNT Novelas",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png",
-    "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/TBS/default/index.m3u8",
-      "http://181.78.88.113:9800/play/a0gg/index.m3u8",
-      "http://190.108.83.69:8000/play/a038",
-      "http://38.56.98.110:8050/play/a04w/index.m3u8",
-      "http://181.78.8.199:8000/play/a0bq/index.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/57.m3u8",
-      "http://45.188.229.33:8000/play/a1jm/index.m3u8"
-    ]
-  },
-  {
-    "name": "Central Comedy",
-    "group": "Cine y Series",
-    "logoUrl": "https://logos-world.net/wp-content/uploads/2022/06/Comedy-Central-Productions-Logo.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a01f",
-      "https://tv-mgmt.gtd.cl/bpk-tv/CMDY/default/index.m3u8",
-      "https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8",
-      "http://190.108.83.69:8000/play/a02z",
-      "http://158.172.155.130:8000/play/a00f/index.m3u8",
-      "http://186.148.196.100:8000/play/a02x"
-    ]
-  },
-  {
-    "name": "A&E",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a-and-e-ar.png",
-    "urls": [
-      "https://tv-mgmt.gtd.cl/bpk-tv/AE/default/index.m3u8",
-      "http://181.78.88.113:9800/play/a09w/index.m3u8",
-      "http://200.48.65.77:8000/play/a01s",
-      "http://181.78.8.199:8000/play/a0k0/index.m3u8",
-      "http://190.108.83.69:8000/play/a02y",
-      "http://38.56.98.110:8050/play/a039/index.m3u8",
-      "http://45.188.229.33:8000/play/a12n/index.m3u8"
-    ]
-  },
-  {
-    "name": "AMC Series",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a02m",
-      "http://158.172.155.130:8000/play/a006/index.m3u8",
-      "http://181.209.37.74:8001/play/a075/index.m3u8?token=miguel2026",
-      "http://191.97.61.32:8000/play/a065/index.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/42.m3u8"
-    ]
-  },
-  {
-    "name": "Lifetime",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/lifetime-ar.png",
-    "urls": [
-      "http://200.48.65.77:8000/play/a02h",
-      "http://181.78.8.199:8000/play/a0cr/index.m3u8"
-    ]
-  },
-  {
-    "name": "Pasiones",
-    "group": "Cine y Series",
-    "logoUrl": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/pasiones-ar.png",
-    "urls": [
-      "http://181.78.88.113:9800/play/a09k/index.m3u8",
-      "http://200.48.65.77:8000/play/a00q",
-      "http://190.108.83.69:8000/play/a03h",
-      "http://38.56.98.110:8050/play/a02n/index.m3u8",
-      "http://45.188.229.33:8000/play/a136/index.m3u8",
-      "http://181.78.88.113:9800/play/a09k/index.m3u8",
-      "http://191.97.61.32:8000/play/a06e/index.m3u8",
-      "http://38.210.3.64:8090/play/a0kb/index.m3u8?hls"
-    ]
-  },
-  {
-    "name": "Kanal D Drama",
-    "group": "Cine y Series",
-    "logoUrl": "https://kanalddrama.com/images/logo.png",
-    "urls": [
-      "http://181.78.88.113:9800/play/a0el/index.m3u8"
     ]
   },
   {
